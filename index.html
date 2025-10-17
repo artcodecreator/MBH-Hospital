@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmood Bashir Hospital</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Google Translator -->
+
+
+
+</head>
+
+<style>
+    /* Google Translate Styling */
+    .translate-container {
+        margin-top: 20px;
+        /* Adjust spacing from the top */
+        text-align: center;
+        display: flex;
+        /* justify-content: center; */
+    }
+
+    /* Customize Dropdown */
+    .goog-te-combo {
+        background: #1e1e1e;
+        color: #fff;
+        border: 2px solid #3f93f1;
+        border-radius: 8px;
+        padding: 5px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+
+    /* Force the translate widget to be visible */
+    .goog-te-gadget {
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+    }
+
+
+    .why-choose-us {
+        padding: 20px 5%;
+
+        text-align: center;
+        border-radius: 15px;
+    }
+
+    .why-choose-us h2 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        font-weight: 600;
+        text-transform: uppercase;
+        color: #dfdfdf;
+    }
+
+    .content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+
+    .form-container {
+        background: linear-gradient(to right, rgba(3, 3, 43, 1), rgba(58, 58, 158, 0.7), rgba(3, 3, 43, 0));
+        border: aqua 1px solid;
+        margin: auto;
+        border-radius: 8px;
+        padding: 20px;
+        width: 80%;
+        text-align: center;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    select {
+        color: #040857;
+        /* background: transparent; */
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #bef90b;
+        border-radius: 5px;
+    }
+
+    input,
+    textarea {
+
+        color: #fff;
+        background: transparent;
+        width: 100%;
+        padding: 10px;
+        margin: 10px 0;
+        border: 1px solid #bef90b;
+        border-radius: 5px;
+    }
+
+    button {
+        background: linear-gradient(to right, rgb(70, 129, 142), rgba(130, 158, 58, 0.7), rgba(170, 33, 9, 1));
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        cursor: pointer;
+        border-radius: 25px;
+        font-size: 20px;
+    }
+
+    button:hover {
+        background: #1ebd50;
+    }
+
+
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .why-choose-us {
+            padding: 60px 5%;
+        }
+
+        .why-choose-us h2 {
+            font-size: 2rem;
+        }
+    }
+</style>
+
+
+<body>
+
+    <nav id="navbar" class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">Mahmood Bashir Hospital</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#experts">Experts</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#services">Specialized</a></li>
+
+                <li><a href="#timing">Timings</a></li>
+                <li><a href="#location">Location</a></li>
+
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Google Translate Widget -->
+    <div class="translate-container">
+        <div id="google_translate_element"></div>
+    </div>
+
+    <!-- Google Translate API Script -->
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,es,fr,de,ur,ar',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, 'google_translate_element');
+        }
+    </script>
+
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <h1 class="hero-title">MEHMOOD BASHIR HOSPITAL</h1>
+        <p class="hero-subtitle">Alhamdulillah! The best treatment center for all diseases.</p>
+    </section>
+
+
+
+
+    <!-- Home Section -->
+    <section id="home" class="section">
+        <div class="container">
+            <div class="content-wrapper">
+                <div class="home-image-container">
+                    <img src="./images/Dr Ghulam Shabbir.png" alt="Dr. Ghulam Shabbir" class="oval-image">
+                </div>
+                <div class="text-content">
+                    <h1 class="main-title">Dr. Ghulam Shabbir</h1>
+                    <h2 class="main-title-D">MBBS, FCPS (General Surgery)</h2>
+                    <p>
+                        A highly experienced and certified general surgeon (MBBS, FCPS).
+                        Former Senior Registrar at Allied Hospital Faisalabad. <br>
+                        Dedicated to providing the best surgical care with state-of-the-art equipment and techniques.
+                    </p>
+                    <div class="button-group">
+                        <a href="https://wa.me/923076562362" class="btn">Get Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <h2 class="section-title">Specialized In</h2>
+        <div class="services-container">
+            <div class="service-box">Stomach</div>
+            <div class="service-box">Gallbladder</div>
+            <div class="service-box">Pancreas</div>
+            <div class="service-box">Hernia</div>
+            <div class="service-box">Thyroid</div>
+            <div class="service-box">Urinary Tract Surgery</div>
+            <div class="service-box">Appendix Surgery</div>
+            <div class="service-box">Hernia Treatment</div>
+            <div class="service-box">Piles Treatment</div>
+            <div class="service-box">Gallbladder and Stone Surgery</div>
+            <div class="service-box">Gastrointestinal Surgery</div>
+            <div class="service-box">Kidney Surgery</div>
+        </div>
+    </section>
+
+    <!-- Meet Our Experts Section -->
+    <section id="experts" class="meet-our-experts">
+        <h2>Meet Our Expert Doctors</h2>
+        <div class="expert-cards">
+
+
+            <div class="card">
+                <div class="image-container">
+                    <img src="./images/OIP.jfif" alt="Expert 2">
+                </div>
+                <h3>Dr. Fayaz Ahmed</h3>
+                <p>MBBS FCPS(Urology) CRSM(Endrology)
+                    <br>Urologist & Endrologist
+                </p>
+
+                <div class="diagnosis-list">
+                    <h4>Specialized In:</h4>
+                    <ul>
+                        <li>Kidney Stones Treatment</li>
+                        <li>Urinary Tract Infections (UTIs) Management</li>
+                        <li>Male Infertility Treatment</li>
+                        <li>Sexual Health & Erectile Dysfunction Treatment</li>
+                        <li>Prostate Diseases (BPH & Prostate Cancer) Management</li>
+                        <li>Bladder Disorders & Incontinence Treatment</li>
+                        <li>Andrology & Male Reproductive Health</li>
+                        <li>Minimally Invasive Urological Surgeries</li>
+                        <li>Endoscopic & Laparoscopic Urological Procedures</li>
+                        <li>Urological Cancer Diagnosis & Treatment</li>
+                    </ul>
+
+                </div>
+
+                <!-- <a href="https://wa.me/923076562362" class="book-btn">Book Appointment</a> -->
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="./images/OIP.jfif" alt="Expert 3">
+                </div>
+                <h3>Dr. Tahir Zaman Khokhar</h3>
+                <p>MBBS, MCPS (Medicine), MD (Medicine)</p>
+
+                <div class="diagnosis-list">
+                    <h4>Specialized In:</h4>
+                    <ul>
+                        <li>Diabetes Management</li>
+                        <li>Hypertension & Blood Pressure Control</li>
+                        <li>Heart Diseases & Cholesterol Management</li>
+                        <li>Gastrointestinal Disorders Treatment</li>
+                        <li>Respiratory Diseases (Asthma, COPD) Management</li>
+                        <li>Thyroid & Hormonal Disorders</li>
+                        <li>Infectious Diseases Treatment</li>
+                        <li>Chronic Disease Management</li>
+                        <li>General Health & Preventive Care</li>
+                        <li>Neurological Disorders (Migraine, Stroke Prevention)</li>
+                    </ul>
+
+                </div>
+                <!-- <a href="https://wa.me/923076562362" class="book-btn">Book Appointment</a> -->
+            </div>
+
+            <div class="card">
+                <div class="image-container">
+                    <img src="./images/usama sultan.jpg" alt="Expert 1">
+                </div>
+                <h3>Dr. Usama Sultan</h3>
+                <p>DPT MPPTA RPT (Pak) PGC Intra-Articular Injections (Ireland)
+                </p>
+                <div class="diagnosis-list">
+                    <h4>Specialized In:</h4>
+                    <ul>
+                        <li>Fractures and Post-operative Rehabilitation</li>
+                        <li>Pain Management Specialist</li>
+                        <li>Sports Injuries Treatment</li>
+                        <li>Bone, Muscle, and Joint Pain Management</li>
+                        <li>Stroke Rehabilitation</li>
+                        <li>Bell's Palsy Rehabilitation</li>
+                        <li>Spine Treatment</li>
+                        <li>Sciatica Treatment</li>
+                        <li>Electrotherapy</li>
+                        <li>Cupping Therapy</li>
+                    </ul>
+                </div>
+
+
+
+                <!-- <a href="https://wa.me/923076562362" class="book-btn">Book Appointment</a> -->
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="./images/OIP.jfif" alt="Expert 1">
+                </div>
+                <h3>Dr. Ruksana Ijaz</h3>
+                <p>MBBS(Punjab) FCPS(OBS & Ginyee)</p>
+                <div class="diagnosis-list">
+                    <h4>Specialized In:</h4>
+                    <ul>
+                        <li>High-Risk Pregnancies</li>
+                        <li>Normal & Cesarean Deliveries</li>
+                        <li>Infertility Treatment</li>
+                        <li>Menstrual Disorders Management</li>
+                        <li>Polycystic Ovary Syndrome (PCOS) Treatment</li>
+                        <li>Hormonal Imbalances & Menopause Care</li>
+                        <li>Laparoscopic & Minimally Invasive Gynecological Surgeries</li>
+                        <li>Family Planning & Contraceptive Counseling</li>
+                        <li>Postpartum Care & Counseling</li>
+                        <li>Diagnosis & Treatment of Gynecological Cancers</li>
+                    </ul>
+
+                </div>
+
+
+
+                <!-- <a href="https://wa.me/923076562362" class="book-btn">Book Appointment</a> -->
+            </div>
+            <div class="card">
+                <div class="image-container">
+                    <img src="./images/OIP.jfif" alt="Expert 3">
+                </div>
+                <h3>Dr. Sumayya Mohsin</h3>
+                <p>MBBS(Punjab) FCPS(OBS & Ginyee)</p>
+
+                <div class="diagnosis-list">
+                    <h4>Specialized In:</h4>
+                    <ul>
+                        <li>High-Risk Pregnancies</li>
+                        <li>Normal & Cesarean Deliveries</li>
+                        <li>Infertility Treatment</li>
+                        <li>Menstrual Disorders Management</li>
+                        <li>Polycystic Ovary Syndrome (PCOS) Treatment</li>
+                        <li>Hormonal Imbalances & Menopause Care</li>
+                        <li>Laparoscopic & Minimally Invasive Gynecological Surgeries</li>
+                        <li>Family Planning & Contraceptive Counseling</li>
+                        <li>Postpartum Care & Counseling</li>
+                        <li>Diagnosis & Treatment of Gynecological Cancers</li>
+                    </ul>
+
+                </div>
+                <!-- <a href="https://wa.me/923076562362" class="book-btn">Book Appointment</a> -->
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- watsapp form -->
+    <div class="form-container">
+        <h2>Book Your Appointment</h2>
+        <form onsubmit="sendToWhatsApp(); return false;">
+            <!-- Patient's Name -->
+            <input type="text" id="patientName" placeholder="Patient Name" required>
+
+            <!-- Age -->
+            <input type="number" id="age" placeholder="Patient Age" required>
+
+            <!-- Address -->
+            <input type="text" id="address" placeholder="Patient Address" required>
+
+            <!-- Doctor Dropdown -->
+            <select id="doctor" required>
+                <option value="" disabled selected>Select Doctor</option>
+                <option value="Dr. Ghulam Shabbir">Dr. Ghulam Shabbir - General Surgeon</option>
+                <option value="Dr. Tahir Zaman Khokhar">Dr. Tahir Zaman Khokhar - Medical Specialist</option>
+                <option value="Dr. Fayyaz Ahmed">Dr. Fayyaz Ahmed - Urologist</option>
+                <option value="Dr. Usama Sultan">Dr. Usama Sultan - Physiotherapist</option>
+                <option value="Dr. Ruksana Ijaz">Dr. Ruksana Ijaz - Gynecologist</option>
+                <option value="Dr. Sumayya Mohsin">Dr. Sumayya Mohsin - Gynecologist</option>
+            </select>
+
+
+
+            <!-- Phone Number -->
+            <input type="tel" id="phone" placeholder="Phone Number" required>
+
+            <!-- Message -->
+            <textarea id="message" placeholder="Your Message" required></textarea>
+
+            <!-- Submit Button -->
+            <button type="submit">Send to WhatsApp</button>
+        </form>
+    </div>
+    <!-- staff section -->
+    <section class="staff-section">
+        <h2>Our Staff Members</h2>
+        <div class="staff-container">
+            <div class="staff-member">
+                <img src="./images/saleem (1).png" alt="Muhammad Saleem" class="staff-image">
+                <h3>Muhammad Saleem</h3>
+                <p>Manager and Administrator</p>
+            </div>
+            <div class="staff-member">
+                <img src="./images/saeed.png" alt="Dr. Jane Smith" class="staff-image">
+                <h3>Saeed Ahmed</h3>
+                <p>Operation Theater Assistant</p>
+            </div>
+            
+            <div class="staff-member">
+                <img src="./images/ali raza.png" alt="Ali Raza Tahir" class="staff-image">
+                <h3>Ali Raza Tahir</h3>
+                <p>POS and Social Media Manager</p>
+            </div>
+            <div class="staff-member">
+                <img src="./images/ali lab.jpeg" alt="Dr. Emily Davis" class="staff-image">
+                <h3>Ali Nawaz</h3>
+                <p>Lab Assistant</p>
+            </div>
+        </div>
+    </section>
+    <!-- our facilities -->
+    <section id="facilities" class="facilities-section">
+        <div class="facilities-container">
+            <h2 class="facilities-title">Our Facilities</h2>
+            <p class="facilities-description">We provide world-class facilities to ensure the best care for our
+                patients.</p>
+
+            <div class="facilities-grid">
+                <!-- Facility 1 -->
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-hospital"></i> <!-- Example icon from FontAwesome -->
+                    </div>
+                    <h3 class="facility-title">Advanced Operation Theaters</h3>
+                    <p class="facility-description">Equipped with the latest technology for safe and precise surgeries.
+                    </p>
+                </div>
+
+                <!-- Facility 2 -->
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-procedures"></i> <!-- Example icon from FontAwesome -->
+                    </div>
+                    <h3 class="facility-title">ICU & Critical Care</h3>
+                    <p class="facility-description">24/7 intensive care units with expert monitoring and support.</p>
+                </div>
+
+                <!-- Facility 3 -->
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-ambulance"></i> <!-- Example icon from FontAwesome -->
+                    </div>
+                    <h3 class="facility-title">Emergency Services</h3>
+                    <p class="facility-description">Round-the-clock emergency care with rapid response teams.</p>
+                </div>
+
+                <!-- Facility 4 -->
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-vial"></i> <!-- Example icon from FontAwesome -->
+                    </div>
+                    <h3 class="facility-title">Laboratory Services</h3>
+                    <p class="facility-description">Advanced testing facilities ensuring precise and reliable medical
+                        diagnostics.</p>
+                </div>
+                <!-- Facility 5 -->
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-capsules"></i> <!-- Example icon from FontAwesome -->
+                    </div>
+                    <h3 class="facility-title">Pharmacy</h3>
+                    <p class="facility-description">Providing high-quality medicines and healthcare products with expert
+                        guidance.</p>
+                </div>
+                <!-- Facility 6 -->
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-mosque"></i> <!-- Example icon from FontAwesome -->
+                    </div>
+                    <h3 class="facility-title">Mosque</h3>
+                    <p class="facility-description">A peaceful and well-maintained prayer area for patients and
+                        visitors.</p>
+                </div>
+                <!-- Facility 7 -->
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-wave-square"></i> <!-- Alternative icon for ultrasound -->
+                    </div>
+                    <h3 class="facility-title">Ultrasound</h3>
+                    <p class="facility-description">Advanced ultrasound technology for precise and reliable medical
+                        imaging.</p>
+                </div>
+                <!-- Facility 8 -->
+                <div class="facility-card">
+                    <div class="facility-icon">
+                        <i class="fas fa-chair"></i> <!-- Icon for waiting area -->
+                    </div>
+                    <h3 class="facility-title">Waiting Area</h3>
+                    <p class="facility-description">A comfortable and spacious waiting area for patients and their
+                        attendants.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Doctor Timings Section -->
+    <section id="timing" class="timing-section">
+        <h2 class="timing-section-title">Doctor Timings at Mahmood Bashir Hospital</h2>
+        <div class="timing-container">
+            <div class="timing-box">
+                <strong>Dr. Ghulam Shabbir</strong>
+                <p>Daily: 4 PM to 8 PM</p>
+            </div>
+            <div class="timing-box">
+                <strong>Dr.Fayyaz Ahmed</strong>
+                <p>Friday 6 PM to 8 PM</p>
+            </div>
+            <div class="timing-box">
+                <strong>Dr.Tahir Zaman Khokhar</strong>
+                <p>Daily: 4 PM to 6 PM</p>
+            </div>
+            <div class="timing-box">
+                <strong>Dr. Usama Sultan</strong>
+                <p>Daily: 4 PM to 6 PM</p>
+            </div>
+            <div class="timing-box">
+                <strong>Dr. Rukhsana Ijaz</strong>
+                <p>Daily: 4 PM to 6 PM</p>
+            </div>
+            <div class="timing-box">
+                <strong>Dr.Sumayya Mohsin</strong>
+                <p>Daily: 2 PM to 6 PM</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- why-choose-us -->
+    <section class="why-choose-us">
+        <div class="container-2">
+            <h2>Why Choose Us?</h2>
+            <div class="expert-cards">
+                <div class="card">
+                    <h3>Expert Medical Team</h3>
+                    <p>Highly qualified doctors and surgeons committed to exceptional patient care.</p>
+                </div>
+                <div class="card">
+                    <h3>Advanced Technology</h3>
+                    <p>Equipped with modern medical tools for precise diagnosis and treatment.</p>
+                </div>
+                <div class="card">
+                    <h3>Comprehensive Services</h3>
+                    <p>From general medicine to specialized surgeries, all under one roof.</p>
+                </div>
+                <div class="card">
+                    <h3>Patient-Centered Care</h3>
+                    <p>Personalized treatment plans focusing on your health and comfort.</p>
+                </div>
+                <div class="card">
+                    <h3>Affordable & Accessible</h3>
+                    <p>High-quality medical care at affordable rates for everyone.</p>
+                </div>
+                <div class="card">
+                    <h3>Community Support</h3>
+                    <p>Regular free medical camps and awareness programs for local residents.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Location Section -->
+    <section id="location" class="location-section">
+        <h2 class="section-title">Location of Mahmood Bashir Hospital</h2>
+        <p class="location-text">Our hospital is located in Wahab Garden Phase III, Qaboola Road, Arifwala.</p>
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5685.967169058821!2d73.0572438337221!3d30.26670289773755!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393d391ecd42e4bb%3A0x671ad189fa4d57c4!2sMahmood%20Bashir%20Hospital%20Arifwala!5e0!3m2!1sen!2s!4v1738070950479!5m2!1sen!2s"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <section class="social-media-section">
+        <h2>Follow Us</h2>
+        <div class="social-icons">
+            <a href="https://www.facebook.com/MehmoodBashirHospital" target="_blank" class="social-icon">
+                <i class="fab fa-facebook"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" class="social-icon">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="https://instagram.com" target="_blank" class="social-icon">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- Floating Arrow -->
+    <div id="floating-arrow" onclick="scrollToHome()">
+        <span>&uarr;</span>
+    </div>
+
+    <Script>
+        function scrollToHome() {
+            const homeSection = document.getElementById('hero');
+            homeSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    </Script>
+
+    <!-- Footer -->
+    <footer id="copyright">
+        <div>
+            <p>©2025 All rights reserved | This template made by ART Code Creator</p>
+        </div>
+    </footer>
+
+
+    <script>
+        function sendToWhatsApp() {
+            // Getting the form values
+            var patientName = document.getElementById("patientName").value;
+            var age = document.getElementById("age").value;
+            var address = document.getElementById("address").value;
+            var doctor = document.getElementById("doctor").value;
+            var phone = document.getElementById("phone").value;
+            var message = document.getElementById("message").value;
+
+            // Replace this with your WhatsApp number (with country code)
+            var whatsappNumber = "923076562362";
+
+            // Constructing the message
+            var url = "https://wa.me/" + whatsappNumber + "?text=" +
+                "*Patient Name: * " + encodeURIComponent(patientName) + "%0A" +
+                "*Age:* " + encodeURIComponent(age) + "%0A" +
+                "*Address:* " + encodeURIComponent(address) + "%0A" +
+                "*Doctor:* " + encodeURIComponent(doctor) + "%0A" +
+                "*Phone:* " + encodeURIComponent(phone) + "%0A" +
+                "*Message:* " + encodeURIComponent(message);
+
+            // Open the WhatsApp URL
+            window.open(url, "_blank");
+        }
+    </script>
+
+</body>
+
+</html>
